@@ -1,7 +1,8 @@
 <h1>Summary</h1>
 
-<p1>Today I added to my existing code for the home page and attempted to fix this bug within my NavBar. The issue for me was that the NavBar was not sticky so as I scrolled through the page, my NavBar would obstruct the user's view. After much work, I recreated my NavBar ad now it is fully functional</p1>
-https://firebase.google.com/images/social.png
+<p1>Today I added to my existing code for the home page and attempted to fix this bug within my NavBar. The issue for me was that the NavBar was not sticky so as I scrolled through the page, my NavBar would obstruct the user's view. After much work, I recreated my NavBar ad now it is fully functional 😄.</p1>
+
+![](https://firebase.google.com/images/social.png)
 
 <h1>Tasks</h1>
 
