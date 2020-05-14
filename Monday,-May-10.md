@@ -1,0 +1,3 @@
+<h1>Summary</h1>
+
+<p1>Today, I continued working on my home page as I am currently trying my best to incorporate a climate change information page that describes the numerous causes, effects, and solutions to climate change. I have not complete this yet but I am on my way to success and completion. Since the home page is the first thing the user sees and is introduced to, it is crucial that looks amazing. Hence, I am spending a large amount of time enhancing the CSS and JS so that its interactive and amazingly beautiful.</p1>
